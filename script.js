@@ -119,7 +119,7 @@ function finishBoot() {
   setTimeout(() => {
     bootScreen.classList.add("hidden");
     desktop.classList.remove("hidden");
-    openWindow("fileExplorer");
+    openWindow("aboutWindow");
     updateClock();
     clearInterval(clockTimer);
     clockTimer = setInterval(updateClock, 1000);
